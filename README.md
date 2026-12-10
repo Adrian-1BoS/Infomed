@@ -1,6 +1,6 @@
 # Infomed
 
-<img src="https://gestlreythduxcbqprab.supabase.co/storage/v1/object/public/logos/120afd64-6911-4e54-81ab-1e656e3c5037-1789168844649.jfif"  width="300">
+<img src="data/images/infomed_image.png"  width="300">
 
 O Infomed é uma plataforma de gestão de estoque e triagem de compatibilidade. Podendo ser usado por 1 pessoa ou 1 cuidador que gerencia os medicamentos de seus pacientes.
 

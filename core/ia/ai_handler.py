@@ -49,9 +49,7 @@ class AIHandler:
         """
         self.gemini_disponivel = False
         self.gemini_models = [
-            "gemini-4-hydrogen",
-            "gemini-3.8-flash",
-            "gemini-3-flash"
+            "gemini-3.7"
         ]
         self.modelo_gemini = self.gemini_models[0]
         # Caso gemini não responda
